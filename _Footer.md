@@ -1,1 +1,1 @@
-test
+[勇気の神様](https://github.com/xsliang/blog/wiki/%E5%8B%87%E6%B0%97%E3%81%AE%E7%A5%9E%E6%A7%98)
